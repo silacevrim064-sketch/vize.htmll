@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kişisel Portföy Projesi</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; line-height: 1.6; }
+    header, footer { background: darkblue; color: white; text-align: center; padding: 20px; }
+    nav a { color: white; margin: 0 10px; text-decoration: none; }
+    section { padding: 40px; }
+    .card { border: 1px solid #871d1d; padding: 20px; border-radius: 12px; margin: 10px 0; }
+    button { padding: 10px 20px; border: none; border-radius: 8px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Benim portfolyom</h1>
+    <nav>
+      <a href="#hakkimda">Hakkımda</a>
+      <a href="Yetenekler ve Eğitim">Yetenekler ve Eğitim</a>
+      <a href="#projeler">Projeler</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+  </header>
+
+  <section id="hakkimda">
+    <h2>Hakkımda</h2>
+    <p>Merhaba, ben Sıla Çevrim yazılım üzerine odaklanan,yaratıcıve çözüm odaklı biriyim
+      projelerimde estetik ve işlevselliği birleştirmeye önem veririm.
+      sürekli öğrenmeye ve kendimi geliştirmeye çalışıyorum
+      hızlı öğrenen aynı zamanda öğrendikleri kolay bir şekilde hayata geçirebilirim.</p>
+  </section>
+  <section id="Yetenekler ve Eğitim">
+    <h2>Yetenek ve Eğitim</h2>
+    <div class="card">Gümüşhane Ünüversitesi'nde internet programcılığı dersleri aldım</div>
+    <div class="card">HTML & CSS & JavaScript dillerinde kendimi geliştiriyorum</div>
+    <div class="card">site tasarlama konusunda bilgiliyim</div>
+    <div class="card">kodlama ve dijital çözümler kulübünde yer aldım</div>
+  </section>
+
+  <section id="projeler">
+    <h2>Projeler</h2>
+    <div class="card">HTML & CSS ile hazırlanmış responsive tasarım</div>
+    <div class="card">JavaScript ile etkileşimli butonlar</div>
+    <div class="card">HTML & CSS & JavaScript ile hazırlanmış portfolyo </div>
+    <div  class="card">HTML ile hazırlanmış to do list</div>
+    <div  class="card">HTML ile hazırlanmış düzenli liste</div>
+    <button onclick="mesajGoster()">Bana Tıkla</button>
+    <p id="mesaj"></p>
+  </section>
+
+  <section id="iletisim">
+    <h2>İletişim</h2>
+    <form>
+      <input type="text" placeholder="Sıla Çevrim" required><br><br>
+      <input type="email" placeholder="silacevrim064" required><br><br>
+      <textarea placeholder="Mesajınız"></textarea><br><br>
+      <button type="submit">Gönder</button>
+    </form>
+  </section>
+g
+    <p>2026 © İnternet Programcılığı Projesi</p>
+  </footer>
+
+  <script>
+    function mesajGoster() {
+      document.getElementById('mesaj').innerText = 'Buton başarıyla çalıştı!';
+    }
+  </script>
+</body>
+</html>
